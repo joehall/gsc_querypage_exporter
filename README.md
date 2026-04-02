@@ -79,7 +79,7 @@ SITE_URL = "https://www.example.com/"   # ← replace with your exact GSC proper
 
 ### Step 4 — Authenticate
 
-When you run Step 4, the script will print an authorization URL. 
+When you run Step 4, the script will print an authorization URL.
 
 1. Open the URL in your browser
 2. Sign in with the Google account that has Search Console access
@@ -170,4 +170,4 @@ Each file contains the following columns:
 
 ## License
 
-MIT
+GPL v3 - https://www.gnu.org/licenses/gpl-3.0.en.html
